@@ -1,0 +1,23 @@
+# 环境变量文件（包含API Key，绝对不能提交！）
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+venv/
+.venv/
+
+# ChromaDB 向量数据库文件（太大了，让用户自己构建）
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+
+# 文档数据
+data/campus_docs/*.pdf
+
+# Streamlit
+.streamlit/

@@ -1,0 +1,28 @@
+# ============================================
+# 校园AI百事通 — 依赖说明
+# ============================================
+
+# --- LLM 框架 ---
+langchain==0.3.13          # LangChain核心：统一LLM调用、链式编排
+langchain-community==0.3.13 # 社区集成：文档加载器、向量库适配器
+langchain-text-splitters   # 文本切分器：把长文档切成小块
+
+# --- 向量数据库 ---
+chromadb==0.5.23           # ChromaDB：轻量级向量数据库，存文本的向量表示
+
+# --- 前端 ---
+streamlit==1.41.1          # Streamlit：纯Python写Web界面，一行HTML都不用
+
+# --- LLM API ---
+openai==1.58.1             # OpenAI SDK：兼容DeepSeek的API调用格式
+
+# --- 文档处理 ---
+pymupdf==1.25.1            # PyMuPDF：解析PDF文件
+beautifulsoup4==4.12.3     # BeautifulSoup：解析HTML网页
+requests==2.32.3           # HTTP请求库
+
+# --- 向量嵌入 ---
+sentence-transformers==3.3.1 # 把文本变成向量（本地运行，免费）
+
+# --- 环境变量 ---
+python-dotenv==1.0.1       # 从.env文件加载API Key等配置
